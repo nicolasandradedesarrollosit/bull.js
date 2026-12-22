@@ -33,7 +33,7 @@ jobs:
       # Once that pull request is merged there are none left: it publishes to npm, then pushes a
       # tag and creates a GitHub release for each published package.
       # v2 is the action for Changesets CLI v3 (v1 publishes but does not see what it published).
-      - uses: changesets/action@v2.1.2
+      - uses: changesets/action@v2.2.0
         with:
           version-script: npm run version-packages
           publish-script: npm run release
